@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "firebase": {
+    "apiKey": "AIzaSyACi5v85WjS1CnaT6bPyOGHhKmwlNa0fY0",
+    "authDomain": "my-new-project-5aa0b.firebaseapp.com",
+    "databaseURL": "https://my-new-project-5aa0b-default-rtdb.firebaseio.com",
+    "projectId": "my-new-project-5aa0b",
+    "storageBucket": "my-new-project-5aa0b.firebasestorage.app",
+    "messagingSenderId": "1065475590812",
+    "appId": "1:1065475590812:android:d50d49309da507454ffb59"
+  },
+  "force_reset": false
+}
